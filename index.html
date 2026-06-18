@@ -108,6 +108,34 @@
   .dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
   .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.25)}
 
+  /* DEMO */
+  .demo{background:var(--areia)}
+  .shot{max-width:980px;margin:40px auto 0;background:#fff;border:0.5px solid var(--borda);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(12,68,124,.13)}
+  .shot .bar{display:flex;gap:7px;align-items:center;padding:11px 14px;border-bottom:0.5px solid var(--borda)}
+  .shot .bar i{width:11px;height:11px;border-radius:50%;background:#D3D1C7;display:inline-block}
+  .shot .url{margin-left:10px;font-size:12px;color:var(--cinza)}
+  .shot img{display:block;width:100%;height:auto}
+  .mkapp{background:#f4f3ef;padding:16px;text-align:left}
+  .mktop{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .mklogo{width:32px;height:32px;border-radius:8px;background:var(--azul);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .mktitle{font-family:'Montserrat',sans-serif;font-weight:800;font-size:16px;color:var(--azul);line-height:1.1}
+  .mksub{font-size:12px;color:var(--cinza)}
+  .mkkpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:12px}
+  .mkcard{background:#fff;border:0.5px solid var(--borda);border-radius:12px;padding:13px 15px;display:flex;align-items:center;gap:11px}
+  .mkic{width:38px;height:38px;border-radius:10px;background:#eaf0f6;display:flex;align-items:center;justify-content:center;color:var(--azul);flex-shrink:0}
+  .mkic svg{width:20px;height:20px}
+  .mkcard .lbl{font-size:12px;color:#8a8a85;margin-bottom:2px}
+  .mkcard .num{font-family:'Montserrat',sans-serif;font-weight:800;font-size:24px;color:#3b3b3a;line-height:1}
+  .mkpanel{background:#fff;border:0.5px solid var(--borda);border-radius:12px}
+  .mkrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;border-top:0.5px solid var(--borda);flex-wrap:wrap}
+  .mkrow:first-child{border-top:none}
+  .mkrow .nm{font-family:'Montserrat',sans-serif;font-weight:600;font-size:14px;color:#333}
+  .mkbadges{display:flex;gap:6px;flex-wrap:wrap}
+  .mkb{font-size:11px;color:#777;background:#f1f0ec;border-radius:99px;padding:3px 9px;white-space:nowrap}
+  .mkb.ok{color:#1d7a55;background:#e3f4ec}
+  .mkb.am{color:#a86a12;background:#fbeed7}
+  .mkillus{font-size:12px;color:var(--cinza);text-align:center;margin-top:12px}
+
   /* CTA */
   .cta{background:var(--ambar);text-align:center}
   .cta h2{font-size:34px;color:var(--azul);margin-bottom:14px}
@@ -270,6 +298,37 @@
     <div class="kicker">O resultado</div>
     <h2 class="title">Seu gerente sabe o que fazer.<br>Você sabe se foi feito.</h2>
     <p class="subtitle">Clareza pra equipe na pista, controle pra você de onde estiver. Sem grupo de WhatsApp virando bagunça.</p>
+  </div>
+</section>
+
+<section class="block demo">
+  <div class="wrap center">
+    <div class="kicker">Por dentro</div>
+    <h2 class="title">A rede inteira num painel só</h2>
+    <p class="subtitle">Organizações, postos, usuários e eventos — a adoção de toda a operação, num lugar só.</p>
+  </div>
+  <div class="wrap">
+    <div class="shot">
+      <div class="bar"><i></i><i></i><i></i><span class="url">app.postohub.com.br</span></div>
+      <div class="mkapp">
+        <div class="mktop">
+          <div class="mklogo"><svg width="20" height="20" viewBox="0 0 100 100"><path d="M27 53 L44 70 L75 33" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="75" cy="33" r="9" fill="#EF9F27"/></svg></div>
+          <div><div class="mktitle">Inteligência da Plataforma</div><div class="mksub">Visão agregada de adoção — toda a rede</div></div>
+        </div>
+        <div class="mkkpis">
+          <div class="mkcard"><div class="mkic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 8h0M9 12h0M9 16h0M15 8h0M15 12h0M15 16h0"/></svg></div><div><div class="lbl">Organizações</div><div class="num">54</div></div></div>
+          <div class="mkcard"><div class="mkic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><div class="lbl">Postos</div><div class="num">117</div></div></div>
+          <div class="mkcard"><div class="mkic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><path d="M15 7a3 3 0 0 1 0 6M3 19a6 6 0 0 1 12 0M14 19a6 6 0 0 0-3-5"/></svg></div><div><div class="lbl">Usuários</div><div class="num">519</div></div></div>
+          <div class="mkcard"><div class="mkic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div><div><div class="lbl">Eventos</div><div class="num">3,1k</div></div></div>
+        </div>
+        <div class="mkpanel">
+          <div class="mkrow"><div class="nm">Rede Sol Nascente</div><div class="mkbadges"><span class="mkb ok">Onboarding ok</span><span class="mkb">12 postos</span><span class="mkb am">8 tarefas ativas</span></div></div>
+          <div class="mkrow"><div class="nm">Posto Avenida Central</div><div class="mkbadges"><span class="mkb ok">Onboarding ok</span><span class="mkb">1 posto</span><span class="mkb">3 checklists</span></div></div>
+          <div class="mkrow"><div class="nm">Rede BR Litoral</div><div class="mkbadges"><span class="mkb ok">Onboarding ok</span><span class="mkb">23 postos</span><span class="mkb am">14 tarefas ativas</span></div></div>
+        </div>
+      </div>
+    </div>
+    <p class="mkillus">Exemplo ilustrativo do painel da plataforma</p>
   </div>
 </section>
 
