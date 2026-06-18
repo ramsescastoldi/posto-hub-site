@@ -3,11 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0C447C">
+<link rel="canonical" href="https://postohub.com.br/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230C447C'/%3E%3Cpath d='M27 53 L44 70 L75 33' fill='none' stroke='%23fff' stroke-width='8.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='27' cy='53' r='7' fill='%23fff'/%3E%3Ccircle cx='44' cy='70' r='7' fill='%23fff'/%3E%3Ccircle cx='75' cy='33' r='8.5' fill='%23EF9F27'/%3E%3C/svg%3E">
 <title>POSTO HUB — O WhatsApp comunica. O POSTO HUB prova.</title>
 <meta name="description" content="POSTO HUB tira a rotina do seu posto das planilhas e cadernos e centraliza tudo no celular do seu time. Checklists ANP, controle de licenças e passagem de turno — com prova do que foi feito.">
 <meta property="og:title" content="POSTO HUB — registra, cobra e prova">
 <meta property="og:description" content="Do frentista ao dono da rede: checklists ANP, controle de licenças e passagem de turno sem fofoca ou esquecimento. Configure em 5 minutos.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://postohub.com.br/">
+<meta property="og:image" content="https://postohub.com.br/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://postohub.com.br/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -78,6 +87,7 @@
 
   /* SECTIONS */
   section.block{padding:66px 0}
+  section[id]{scroll-margin-top:84px}
   .center{text-align:center}
   .kicker{font-weight:600;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--ambar);margin-bottom:14px}
   h2.title{font-size:32px;color:var(--azul);margin-bottom:14px}
@@ -165,6 +175,8 @@
     .cta h2{font-size:46px}
   }
   @media(min-width:1024px){.hero h1{font-size:66px}}
+  @media(max-width:400px){.phone{width:256px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
@@ -172,7 +184,7 @@
 <header>
   <div class="wrap nav">
     <div class="brand">
-      <svg viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#0C447C"/><path d="M27 53 L44 70 L75 33" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="53" r="7" fill="#fff"/><circle cx="44" cy="70" r="7" fill="#fff"/><circle cx="75" cy="33" r="8.5" fill="#EF9F27"/></svg>
+      <svg aria-hidden="true" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#0C447C"/><path d="M27 53 L44 70 L75 33" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="53" r="7" fill="#fff"/><circle cx="44" cy="70" r="7" fill="#fff"/><circle cx="75" cy="33" r="8.5" fill="#EF9F27"/></svg>
       <span class="name">POSTO<span class="amber"> HUB</span></span>
     </div>
     <nav class="nav-links">
@@ -180,7 +192,7 @@
       <a href="#como">Como funciona</a>
       <a href="#produto">O produto</a>
     </nav>
-    <a class="btn btn-amber" href="#acessar" onclick="acessar(event)">Acessar</a>
+    <a class="btn btn-amber" href="https://app.postohub.com.br/" target="_blank" rel="noopener" onclick="acessar(event)">Acessar</a>
   </div>
 </header>
 
@@ -191,7 +203,7 @@
       <h1>O WhatsApp comunica.<br>O POSTO HUB <span class="amber">registra, cobra e&nbsp;prova</span>.</h1>
       <p class="lead">Tire a rotina do seu posto das planilhas e cadernos e centralize tudo no celular do seu time — do frentista ao dono da rede.</p>
       <div class="hero-cta">
-        <a class="btn btn-amber" href="#acessar" onclick="acessar(event)">Cadastre-se agora &rarr;</a>
+        <a class="btn btn-amber" href="https://app.postohub.com.br/" target="_blank" rel="noopener" onclick="acessar(event)">Cadastre-se agora &rarr;</a>
         <a class="btn btn-ghost" href="#como">Ver como funciona</a>
       </div>
       <p class="hero-note">Configure sua operação em 5 minutos. Funciona em qualquer celular.</p>
@@ -253,22 +265,22 @@
   <div class="wrap">
     <div class="feat-grid">
       <div class="feat">
-        <div class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="#0C447C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <div class="fic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0C447C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
         <h3>Checklists ANP</h3>
         <p>Conferências e rotinas no padrão ANP, sempre registradas e prontas pra fiscalização.</p>
       </div>
       <div class="feat">
-        <div class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="#0C447C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M9 16l2 2 4-4"/></svg></div>
+        <div class="fic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0C447C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M9 16l2 2 4-4"/></svg></div>
         <h3>Controle de licenças</h3>
         <p>Licenças e vencimentos sob controle, com aviso antes de vencer. Nada pega você de surpresa.</p>
       </div>
       <div class="feat">
-        <div class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="#0C447C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+        <div class="fic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0C447C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
         <h3>Passagem de turno</h3>
         <p>O turno passa limpo: sem fofoca, sem "achei que tinha feito". Cada responsabilidade no lugar.</p>
       </div>
       <div class="feat">
-        <div class="fic"><svg viewBox="0 0 24 24" fill="none" stroke="#0C447C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+        <div class="fic"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#0C447C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
         <h3>Prova do que foi feito</h3>
         <p>Cada tarefa com responsável, horário e foto. Você sabe se foi feito — não só se foi avisado.</p>
       </div>
@@ -308,7 +320,7 @@
     <p class="subtitle">Organizações, postos, usuários e eventos — a adoção de toda a operação, num lugar só.</p>
   </div>
   <div class="wrap">
-    <div class="shot">
+    <div class="shot" aria-hidden="true">
       <div class="bar"><i></i><i></i><i></i><span class="url">app.postohub.com.br</span></div>
       <div class="mkapp">
         <div class="mktop">
@@ -336,14 +348,14 @@
   <div class="wrap">
     <h2>Configure sua operação em 5 minutos.</h2>
     <p>Cadastre-se agora e tire o seu posto das planilhas e cadernos. Do frentista ao dono da rede.</p>
-    <a class="btn btn-blue" href="#" onclick="acessar(event)">Cadastre-se agora &rarr;</a>
+    <a class="btn btn-blue" href="https://app.postohub.com.br/" target="_blank" rel="noopener" onclick="acessar(event)">Cadastre-se agora &rarr;</a>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div class="brand">
-      <svg width="30" height="30" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#185FA5"/><path d="M27 53 L44 70 L75 33" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="53" r="7" fill="#fff"/><circle cx="44" cy="70" r="7" fill="#fff"/><circle cx="75" cy="33" r="8.5" fill="#EF9F27"/></svg>
+      <svg aria-hidden="true" width="30" height="30" viewBox="0 0 100 100"><rect width="100" height="100" rx="24" fill="#185FA5"/><path d="M27 53 L44 70 L75 33" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="27" cy="53" r="7" fill="#fff"/><circle cx="44" cy="70" r="7" fill="#fff"/><circle cx="75" cy="33" r="8.5" fill="#EF9F27"/></svg>
       <span class="name" style="font-family:Montserrat;font-weight:800;font-size:18px">POSTO<span class="amber"> HUB</span></span>
     </div>
     <p>Sua operação na mão · checklist digital para postos de combustível</p>
@@ -380,7 +392,7 @@
   var sl=document.getElementById('slider');
   if(sl){
     sl.addEventListener('scroll',function(){
-      var i=Math.round(sl.scrollLeft/(sl.scrollWidth/4));
+      var i=Math.max(0,Math.min(3,Math.round(sl.scrollLeft/(sl.scrollWidth/4))));
       document.querySelectorAll('.dot').forEach(function(d,k){d.style.background=k===i?'#EF9F27':'rgba(255,255,255,.25)'});
     });
   }
